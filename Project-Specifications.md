@@ -1,0 +1,3 @@
+1. Er is 1 kanaal waarin verzoeken gemaakt mogen worden. Kanaal ID: 447880903750844416 (Gebruik voor nu maar een chat kanaal van deze dc server)
+2. De bot moet een specifiek kanaal joinen als de requester niet in een spreek kanaal zit. Kanaal ID: 447880634409549844 (Gebruik voor nu maar een voice kanaal van deze dc server)
+3. De bot mag geen content afspelen die niet gebruikt mag worden voor commercieel gebruik. (De bot moet voor release getest worden hierop! Omdat er een forse boete voor gerekend kan worden voor deze overtreding)
